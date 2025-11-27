@@ -1,0 +1,62 @@
+
+body { 
+    font-family: Arial; 
+    background: white; 
+    color: black; 
+    margin: 0; 
+}
+
+header { 
+    background: #003300; 
+    color: white; 
+    padding: 20px; 
+    position: relative; /* wichtig für absolute Position des Logos */
+}
+
+nav a { 
+    margin-right: 15px; 
+    color: white; 
+    text-decoration: none; 
+}
+
+main { 
+    padding: 20px; 
+}
+
+footer { 
+    text-align: center; 
+    padding: 10px; 
+    background: #111; 
+    color: white; 
+    margin-top: 20px; 
+}
+
+/* Logo rechts oben */
+.logo {
+    position: absolute;  /* absolut innerhalb des Headers */
+    top: 20px;
+    right: 20px;
+    height: 80px;        /* Höhe anpassen */
+border: 2px solid #0A662F;
+    border-radius: 8px;
+}
+
+/* Wappen im Main-Bereich */
+.wappen {
+    width: 50px;         /* feste Breite */
+    height: auto;        /* proportional */
+    display: block;      
+    margin: 20px auto;   /* zentriert */
+    border: 2px solid #0A662F;
+    border-radius: 8px;
+}
+.video-container {
+    text-align: center; /* Zentriert das Video horizontal */
+    margin: 20px 0;     /* Abstand oben und unten */
+}
+
+video {
+    max-width: 100%;    /* Responsiv, passt sich der Bildschirmbreite an */
+    height: auto;
+    border: 2px solid #000; /* optional, schöner Rahmen */
+    border-radius: 8px;      /* optional, abgerundete Ecken */
